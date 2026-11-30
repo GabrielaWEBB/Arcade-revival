@@ -1,29 +1,74 @@
-nav > ul{
-list-style-type: none;
-margin: 0;
-padding: 0;
-overflow: hidden;
-background-color: gray;
+
+    nav > ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: rgb(0, 0, 0);
+    display: grid;
+    grid-template-columns: 1fr 1fr  1fr 1fr;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+    }
+
+    nav > ul > li > a{
+        display: block;
+        color: rgb(0, 195, 255);
+        text-align: center;
+        padding: 14px 16px;
+        text-decoration: none;
+        position: relative;
+        z-index: 1;
+
+    }
+
+    nav > ul > li > a::before{
+        content:"" ;
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 178, 233, 0.658);
+        top: 0%;
+        left: 0%;
+        z-index: -1;
+        opacity: 0;
+        transform:scale(0.5);
+        transition:opacity 0.3s ease, transform 0.3s ease;
+
+    }
+
+    nav > ul > li > a:hover::before {
+        animation: pulse 1s infinite alternate;
+
+    }
+
+    @keyframes pulse{
+        0%{
+            transform: scale(0.8);
+            opacity: 0.3;
+        }
+        100%{transform: scale(1);
+            opacity: 0.8;
+        }
+    }
+
+.spelarkiv-grid {
+display: grid;
+grid-template-columns: 1fr 1fr 1fr 1fr;
+grid-template-rows: 20% 30% 42% 8%;
+grid-template-areas: 
+". header header ."
+" bild bild bild bild"
+" text text text text"
+". footer footer ."
+;
+padding: 5%;
 }
 
-nav > ul > li{
-float: left;
+.bild{
+    grid-area: bild;
 }
 
-nav > ul > li > a{
-    display: block;
-    color: purple;
-    text-align: center;
-    padding: 14 px 16px;
-}
-
-nav > ul > li > a:hover{
-    0% {background-color: black;}
-    25% {background-color: blue;}
-    50% {background-color:green;}
-    75% {background-color: yellow;}
-    100% {background-color:}
-    
-Blinkande hovringseffekt
-
+.text{
+    grid-area: text;
 }
