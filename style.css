@@ -1,0 +1,29 @@
+nav > ul{
+list-style-type: none;
+margin: 0;
+padding: 0;
+overflow: hidden;
+background-color: gray;
+}
+
+nav > ul > li{
+float: left;
+}
+
+nav > ul > li > a{
+    display: block;
+    color: purple;
+    text-align: center;
+    padding: 14 px 16px;
+}
+
+nav > ul > li > a:hover{
+    0% {background-color: black;}
+    25% {background-color: blue;}
+    50% {background-color:green;}
+    75% {background-color: yellow;}
+    100% {background-color:}
+    
+Blinkande hovringseffekt
+
+}
