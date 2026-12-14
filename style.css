@@ -1,33 +1,140 @@
+@import url("https://fonts.googleapis.com/css2?family=Tiny5:ital,wght@0,100..900;1,100..900&display=sway");
+
+body{
+    background-color: #100020;
+    color: white;
+    text-align: center;
+    font-family: monospace;
+
+    display: grid;
+    min-height: 100vh;
+    grid-template-rows: 100px 1fr 100px;
+
+
+}
+/*
+---------------------------Navigation----------------------------------------
+*/
 nav > ul{
 list-style-type: none;
 margin: 0;
 padding: 0;
 overflow: hidden;
-background-color: gray;
-}
+background-color: rgb(0, 0, 0);
+display: grid;
+grid-template-columns: 1fr 1fr  1fr 1fr;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 
-nav > ul > li{
-float: left;
 }
 
 nav > ul > li > a{
     display: block;
-    color: purple;
+    color: rgb(0, 195, 255);
     text-align: center;
-    padding: 14 px 16px;
+    padding: 14px 16px;
+    text-decoration: none;
+    position: relative;
+    z-index: 1;
+
 }
 
-nav > ul > li > a:hover{
-    0% {background-color: black;}
-    25% {background-color: blue;}
-    50% {background-color:green;}
-    75% {background-color: yellow;}
-    100% {background-color:}
+nav > ul > li > a::before{
+    content:"" ;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 178, 233, 0.658);
+    top: 0%;
+    left: 0%;
+    z-index: -1;
+    opacity: 0;
+    transform:scale(0.5);
+    transition:opacity 0.3s ease, transform 0.3s ease;
+
+}
+
+nav > ul > li > a:hover::before {
+    animation: pulse 1s infinite alternate;
+
+}
+
+@keyframes pulse{
+    0%{
+        transform: scale(0.8);
+        opacity: 0.3;
+    }
+    100%{transform: scale(1);
+        opacity: 0.8;
+    }
+}
+
+/*
+---------------------------Spelarkiv----------------------------------------
+*/
+ .card-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-areas: 
+    "galaxy-fighter quest taxi dust"
+    ;
+    column-gap: 5%;
+    border: #ff00ff;
+}
+.card-grid img{
+    max-width: 350px;
+}
+.galaxy-fighter{
+    grid-area: galaxy-fighter;
+}
+
+.quest{
+    grid-area: quest;
+}
+
+.taxi{ 
+    grid-area: taxi;
+}
+
+.dust{
+    grid-area: dust;
+}
+
+.pixel-font{
+    font-family: Tiny5;
+}
+
+.pris{
+    animation: blinka 1s infinite;
+    color: rgb(255, 238, 0);
+}
+
+@keyframes blinka{
+    0% {opacity: 1;}
+    50% {opacity: 0;}
+    100% {opacity: 1;}
+}
+
+        
+  
+
+/*
+----------------------------------Huvudterminal----------------------------
+*/
+    .terminal {
+        border:5px solid cyan;
+        padding : 40px;
+        margin: 50px;
+        box-shadow: 0 0 20px cyan; 
     
-Blinkande hovringseffekt
+    }
 
-}
-
+    ht1 {
+        color: #ff00ff;
+        font-size: 40px;
+        text-shadow: 0 0 10px #ff00ff;
+        font-family: monospace;
+    }
+        
 .spelknapp {
     background-color: red;
     color: white;
@@ -40,8 +147,37 @@ Blinkande hovringseffekt
 
 }
 
-@keyframes blink {
-    50% {
-        opacity: 0.4;
+    @keyframes blink {
+        50% {
+            opacity: 0.4;
+        }
     }
-}
+
+    .oppettider {
+        border: 3px solid cyan;
+        padding: 15px;
+        margin: 30px;
+        box-shadow: 0 0 10px cyan;
+    }
+
+    .dagens-spel {
+        display: inline-block;
+        background-color:purple;
+        padding: 15 px;
+        transform:rotate(-5deg);
+        box-shadow: 0 0 10px magenta;
+
+    }
+    
+    .scanlines {
+        background: repeating-linear-gardient (
+            transparent,
+            transparent 3px,
+            rgba (255,255,0.1) 4px
+        );
+    }
+
+    /*
+    _________________________________________Kontakt__________________________--
+    */
+    
