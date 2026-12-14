@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Tiny5:ital,wght@0,100..900;1,100..900&display=sway");
+
 body{
     background-color: #100020;
     color: white;
@@ -7,6 +9,8 @@ body{
     display: grid;
     min-height: 100vh;
     grid-template-rows: 100px 1fr 100px;
+
+
 }
 /*
 ---------------------------Navigation----------------------------------------
@@ -76,6 +80,9 @@ nav > ul > li > a:hover::before {
     column-gap: 5%;
     border: #ff00ff;
 }
+.card-grid img{
+    max-width: 350px;
+}
 .galaxy-fighter{
     grid-area: galaxy-fighter;
 }
@@ -92,9 +99,13 @@ nav > ul > li > a:hover::before {
     grid-area: dust;
 }
 
+.pixel-font{
+    font-family: Tiny5;
+}
+
 .pris{
     animation: blinka 1s infinite;
-    color: rgb(255, 187, 0);
+    color: rgb(255, 238, 0);
 }
 
 @keyframes blinka{
