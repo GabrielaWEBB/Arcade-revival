@@ -78,25 +78,36 @@ nav > ul > li > a:hover::before {
     "galaxy-fighter quest taxi dust"
     ;
     column-gap: 5%;
-    border: #ff00ff;
 }
 .card-grid img{
     max-width: 350px;
 }
 .galaxy-fighter{
     grid-area: galaxy-fighter;
+    border-color: #d400ff;
+    border-radius: 10px;
+    border-style: solid;
 }
 
 .quest{
     grid-area: quest;
+    border-color: #00ffdd;
+    border-radius: 10px;
+    border-style: solid;
 }
 
 .taxi{ 
     grid-area: taxi;
+    border-style: solid;
+    border-color: #d400ff;
+    border-radius: 10px;
 }
 
 .dust{
     grid-area: dust;
+    border-color: #00ffdd;
+    border-radius: 10px;
+    border-style: solid;
 }
 
 .pixel-font{
@@ -178,4 +189,54 @@ nav > ul > li > a:hover::before {
     /*
     _________________________________________Kontakt__________________________--
     */
+
+    .kvitto-grid{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: 1fr;
+        grid-template-areas: 
+        ". header ."
+        ". mitten ."
+        "footer footer footer"
+        ;
+
+    }
+    header{
+        grid-area: header;
+       color: #ff00ff;
+    }
+
+.mitten{
+    grid-area: mitten;
+    border-style: solid;
+    border-color: #ffe499;
+    border-width: 5px;
+    background-color: #fffbe7;
+    color:#100020;
+    height: 1000px;
+}
+
+    .karta{
+
+        width: 600px;
+        border-style:solid;
+        border-color: #ff00ff;
+    border-style: groove;
+        border-width: 10px;
+    }
+
+    .footer{
+        grid-area: footer;
     
+    }
+
+    .snedställd{
+        display: inline-block;
+        transform: rotate(-5deg);
+        color: #c300ff;
+
+    }
+
+    h3{
+        color: #ff00ff;
+    }
