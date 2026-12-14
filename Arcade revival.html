@@ -106,4 +106,92 @@
 
 </body>
 
+</html><style>
+    <body>
+        background-color: #100020;
+        color: white;
+        text-align: center;
+        font-family: monospace;
+  
+
+  .terminal {
+        border:5px solid cyan;
+        padding : 40px;
+        margin: 50px;
+        box-shadow: 0 0 20px cyan; 
+    
+    }
+
+    ht1 {
+        color: #ff00ff;
+        font-size: 40px;
+        text-shadow: 0 0 10px #ff00ff;
+        font-family: monospace;
+    }
+        
+    .spelknapp {
+        background-color: red;
+        color:white;
+        padding: 20px 40px;
+        font-size: 25px;
+        border: 3px solid white;
+        cursor: pointer;
+        animation: blink is infinite;
+    }
+
+    @keyframes blink {
+        50% {
+            opacity: 0.4;
+        }
+    }
+
+    .oppettider {
+        border: 3px solid cyan;
+        padding: 15px;
+        margin: 30px;
+        box-shadow: 0 0 10px cyan;
+    }
+
+    .dagens-spel {
+        display: inline-block;
+        background-color:purple;
+        padding: 15 px;
+        transform:rotate(-5deg);
+        box-shadow; 0 0 10px magenta;
+
+    }
+
+    .scanlines {
+        background: repeating-linear-gardient (
+            transparent,
+            transparent 3px,
+            rgba (255,255,0.1) 4px
+        );
+    }
+</head>
+
+<body>
+
+    <div class="terminal scanlines">
+
+        <h1>ARCADE REVIVAL</h1>
+        <h2>THE ONLY WAY TO PLAY.</h2>
+
+        <br>
+
+        <button class="spelknapp">Spela nu!</button>
+
+        <div class="oppettider">
+            <h2>öppet: 18:00 - 02:00</h2>
+        </div>
+
+        <div class=dagens-spel">
+            <h3>Dagens Klassiker:</h3>
+            <p>Galax Fighter!</p>
+        </div>
+
+    </div>
+
+</body>
+
 </html>
