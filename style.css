@@ -146,15 +146,17 @@ nav > ul > li > a:hover::before {
         font-family: monospace;
     }
         
-    .spelknapp {
-        background-color: red;
-        color:white;
-        padding: 20px 40px;
-        font-size: 25px;
-        border: 3px solid white;
-        cursor: pointer;
-        animation: blink is infinite;
-    }
+.spelknapp {
+    background-color: red;
+    color: white;
+    padding: 20px 40px;
+    font-size:25px;
+    border: 3px solid white;
+    cursor: pointer;
+    animation: blink is infinite;
+    box-shadow: 0 0 20px red;
+
+}
 
     @keyframes blink {
         50% {
@@ -240,3 +242,4 @@ nav > ul > li > a:hover::before {
     h3{
         color: #ff00ff;
     }
+    
