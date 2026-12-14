@@ -75,12 +75,17 @@ nav > ul > li > a:hover::before {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
     grid-template-areas: 
+    "header header header header"
     "galaxy-fighter quest taxi dust"
     ;
     column-gap: 5%;
 }
 .card-grid img{
     max-width: 350px;
+}
+
+h1{
+    grid-area: header;
 }
 .galaxy-fighter{
     grid-area: galaxy-fighter;
@@ -131,7 +136,7 @@ nav > ul > li > a:hover::before {
 /*
 ----------------------------------Huvudterminal----------------------------
 */
-    .terminal {
+    .terminal{
         border:5px solid cyan;
         padding : 40px;
         margin: 50px;
@@ -153,7 +158,7 @@ nav > ul > li > a:hover::before {
     font-size:25px;
     border: 3px solid white;
     cursor: pointer;
-    animation: blink is infinite;
+    animation: blink 1s infinite;
     box-shadow: 0 0 20px red;
 
 }
