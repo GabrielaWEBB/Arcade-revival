@@ -10,8 +10,20 @@ body{
     min-height: 100vh;
     grid-template-rows: 100px 1fr 100px;
 
-
+    background-image: repeating-linear-gradient(
+        to bottom,
+        transparent 0px,
+        transparent 3px,
+        rgba(0, 255, 255, 0.12) 4px
+    );
 }
+body#highscore{
+    grid-template-rows: auto auto 1fr  100px;
+}
+body#highscore h1{
+    grid-area: unset;
+}
+
 /*
 ---------------------------Navigation----------------------------------------
 */
@@ -185,13 +197,7 @@ h1{
 
     }
     
-    .terminal-scanlines {
-        background: repeating-linear-gradient(
-            transparent,
-            transparent 3px, 
-            rgba(255, 255, 0, 0.1) 4px
-        );
-    }
+   
 
     /*
     _________________________________________Kontakt__________________________--
@@ -207,7 +213,12 @@ h1{
         "footer footer footer"
         ;
 
+
     }
+    .kvitto-grid ul{
+        list-style-type: none;
+    }
+    
     header{
         grid-area: header;
        color: #ff00ff;
@@ -247,15 +258,14 @@ h1{
     h3{
         color: #ff00ff;
     }
-    
+
 /*
     _________________________________________High score__________________________--
     */
 
 
     table{
-        display: table;
-        width: 90%;
+        width: 70%;
         border-collapse: collapse;
         margin-left:auto;
         margin-right: auto;
@@ -263,9 +273,9 @@ h1{
 
     th, td{
         border: 1px solid black;
-        background-color: rgb(60, 255, 0);
+        background-color: #14ac00;
         color: #100020;
-        padding: 10px;
+        padding: 60px;
         text-align: center;
 
     }
@@ -284,9 +294,19 @@ h1{
     }
 
     .logg{
-        background-color: green;
-        color: greenyellow;
+        background-color: #042000a8;
+    color: greenyellow;
+    padding: 10px;
+    text-align: center;
     }
 
+    th::before {
+    content: ">> ";
+    color: magenta;
+    }
 
+    th::after {
+    content: " <<";
+    color: magenta;
+    }
     
