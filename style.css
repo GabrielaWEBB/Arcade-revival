@@ -136,7 +136,7 @@ h1{
 /*
 ----------------------------------Huvudterminal----------------------------
 */
-    .terminal{
+    .terminal-scanlines{
         border:5px solid cyan;
         padding : 40px;
         margin: 50px;
@@ -144,7 +144,7 @@ h1{
     
     }
 
-    ht1 {
+    h1 {
         color: #ff00ff;
         font-size: 40px;
         text-shadow: 0 0 10px #ff00ff;
@@ -179,17 +179,17 @@ h1{
     .dagens-spel {
         display: inline-block;
         background-color:purple;
-        padding: 15 px;
+        padding: 15px;
         transform:rotate(-5deg);
         box-shadow: 0 0 10px magenta;
 
     }
     
-    .scanlines {
-        background: repeating-linear-gardient (
+    .terminal-scanlines {
+        background: repeating-linear-gradient(
             transparent,
-            transparent 3px,
-            rgba (255,255,0.1) 4px
+            transparent 3px, 
+            rgba(255, 255, 0, 0.1) 4px
         );
     }
 
@@ -247,4 +247,46 @@ h1{
     h3{
         color: #ff00ff;
     }
+    
+/*
+    _________________________________________High score__________________________--
+    */
+
+
+    table{
+        display: table;
+        width: 90%;
+        border-collapse: collapse;
+        margin-left:auto;
+        margin-right: auto;
+    }
+
+    th, td{
+        border: 1px solid black;
+        background-color: rgb(60, 255, 0);
+        color: #100020;
+        padding: 10px;
+        text-align: center;
+
+    }
+
+
+    .guld td{
+        background-color: gold;
+    }
+
+    .silver td{
+        background-color: rgb(173, 163, 163);
+    }
+
+    .bronze td{
+        background-color: rgb(204, 117, 37);
+    }
+
+    .logg{
+        background-color: green;
+        color: greenyellow;
+    }
+
+
     
